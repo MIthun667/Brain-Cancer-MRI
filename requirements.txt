@@ -1,0 +1,15 @@
+torch
+torchvision
+timm
+scikit-learn
+numpy
+pandas
+matplotlib
+tqdm
+scipy
+Pillow
+opencv-python
+pyyaml
+rich
+umap-learn
+captum
